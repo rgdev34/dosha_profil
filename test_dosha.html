@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Test Dosha Ayurvédique</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f4f6f8;
+    color: #2c3e50;
+    line-height: 1.6;
+  }
+  h1 {
+    color: #1abc9c;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  p.intro {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+  .question {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  }
+  .question p {
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  label {
+    display: block;
+    margin: 3px 0;
+  }
+  .buttons {
+    text-align: center;
+    margin-top: 20px;
+  }
+  button {
+    padding: 10px 20px;
+    margin: 5px;
+    background: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  button:hover {
+    background: #2980b9;
+  }
+  .result {
+    margin-top: 30px;
+    font-weight: bold;
+    background: #ecf0f1;
+    padding: 15px;
+    border-radius: 8px;
+  }
+</style>
+</head>
+<body>
+
+<h1>Test Dosha Ayurvédique</h1>
+<p class="intro">Cochez les affirmations qui vous correspondent. À la fin, cliquez sur "Voir mon profil" pour connaître votre dosha dominant et téléchargez votre résultat.</p>
+
+<form id="doshaForm">
+
+<!-- ===== PROFIL MENTAL ===== -->
+<div class="question">
+<p>1. Activité mentale</p>
+<label><input type="checkbox" value="vata"> Rapide et agitée</label>
+<label><input type="checkbox" value="pitta"> Vive et agressive</label>
+<label><input type="checkbox" value="kapha"> Calme et stable</label>
+</div>
+
+<div class="question">
+<p>2. Mémoire</p>
+<label><input type="checkbox" value="vata"> Plutôt à court terme</label>
+<label><input type="checkbox" value="pitta"> Bonne mémoire générale</label>
+<label><input type="checkbox" value="kapha"> Excellente mémoire à long terme</label>
+</div>
+
+<div class="question">
+<p>3. Pensées</p>
+<label><input type="checkbox" value="vata"> Changent constamment</label>
+<label><input type="checkbox" value="pitta"> Généralement stables</label>
+<label><input type="checkbox" value="kapha"> Stables et fixes</label>
+</div>
+
+<div class="question">
+<p>4. Concentration</p>
+<label><input type="checkbox" value="vata"> Bonne à court terme</label>
+<label><input type="checkbox" value="pitta"> Meilleure que la moyenne</label>
+<label><input type="checkbox" value="kapha"> Bonne à long terme</label>
+</div>
+
+<div class="question">
+<p>5. Apprentissage</p>
+<label><input type="checkbox" value="vata"> Rapide sur de nouveaux concepts</label>
+<label><input type="checkbox" value="pitta"> Vitesse moyenne à modérée</label>
+<label><input type="checkbox" value="kapha"> Lent mais durable</label>
+</div>
+
+<div class="question">
+<p>6. Rêves</p>
+<label><input type="checkbox" value="vata"> Effrayants, de vol ou de fuite</label>
+<label><input type="checkbox" value="pitta"> Colériques, de feu ou aventures</label>
+<label><input type="checkbox" value="kapha"> Eau, romance, nuages</label>
+</div>
+
+<div class="question">
+<p>7. Sommeil</p>
+<label><input type="checkbox" value="vata"> Léger, facilement interrompu</label>
+<label><input type="checkbox" value="pitta"> Moyen, réparateur</label>
+<label><input type="checkbox" value="kapha"> Lourd et long</label>
+</div>
+
+<div class="question">
+<p>8. Parole et voix</p>
+<label><input type="checkbox" value="vata"> Rapide, parfois des mots manquent, voix aiguë</label>
+<label><input type="checkbox" value="pitta"> Rapide et claire, voix moyenne</label>
+<label><input type="checkbox" value="kapha"> Lente et douce, voix grave</label>
+</div>
+
+<!-- ===== PROFIL COMPORTEMENTAL ===== -->
+<div class="question">
+<p>9. Habitudes alimentaires</p>
+<label><input type="checkbox" value="vata"> Mange rapidement</label>
+<label><input type="checkbox" value="pitta"> Mange à vitesse moyenne</label>
+<label><input type="checkbox" value="kapha"> Mange lentement</label>
+</div>
+
+<div class="question">
+<p>10. Faim</p>
+<label><input type="checkbox" value="vata"> Irrégulière</label>
+<label><input type="checkbox" value="pitta"> Intense, besoin immédiat</label>
+<label><input type="checkbox" value="kapha"> Peut facilement sauter un repas</label>
+</div>
+
+<div class="question">
+<p>11. Préférences alimentaires</p>
+<label><input type="checkbox" value="vata"> Préfère chaud</label>
+<label><input type="checkbox" value="pitta"> Préfère froid</label>
+<label><input type="checkbox" value="kapha"> Préfère sec et chaud</label>
+</div>
+
+<div class="question">
+<p>12. Objectifs</p>
+<label><input type="checkbox" value="vata"> Se distrait facilement</label>
+<label><input type="checkbox" value="pitta"> Focalisé et déterminé</label>
+<label><input type="checkbox" value="kapha"> Lent et constant</label>
+</div>
+
+<div class="question">
+<p>13. Relations</p>
+<label><input type="checkbox" value="vata"> Plusieurs courtes</label>
+<label><input type="checkbox" value="pitta"> Intenses</label>
+<label><input type="checkbox" value="kapha"> Longues et profondes</label>
+</div>
+
+<div class="question">
+<p>14. Libido</p>
+<label><input type="checkbox" value="vata"> Variable ou faible</label>
+<label><input type="checkbox" value="pitta"> Modérée</label>
+<label><input type="checkbox" value="kapha"> Forte</label>
+</div>
+
+<div class="question">
+<p>15. Travail</p>
+<label><input type="checkbox" value="vata"> Mieux en supervision</label>
+<label><input type="checkbox" value="pitta"> Mieux seul</label>
+<label><input type="checkbox" value="kapha"> Mieux en groupe</label>
+</div>
+
+<div class="question">
+<p>16. Climat</p>
+<label><input type="checkbox" value="vata"> Aversion pour le froid</label>
+<label><input type="checkbox" value="pitta"> Aversion pour la chaleur</label>
+<label><input type="checkbox" value="kapha"> Aversion pour humidité/froid humide</label>
+</div>
+
+<div class="question">
+<p>17. Excitation</p>
+<label><input type="checkbox" value="vata"> S’excite facilement</label>
+<label><input type="checkbox" value="pitta"> Excitation moyenne, souvent liée au stress</label>
+<label><input type="checkbox" value="kapha"> S’excite lentement</label>
+</div>
+
+<div class="question">
+<p>18. Argent et amitiés</p>
+<label><input type="checkbox" value="vata"> Dépense vite et amitiés courtes</label>
+<label><input type="checkbox" value="pitta"> Économise mais dépense parfois beaucoup, amitiés liées au travail</label>
+<label><input type="checkbox" value="kapha"> Économise régulièrement, amitiés durables</label>
+</div>
+
+<!-- ===== PROFIL ÉMOTIONNEL ===== -->
+<div class="question">
+<p>19. Humeur et stress</p>
+<label><input type="checkbox" value="vata"> Humeur change vite, stress = peur</label>
+<label><input type="checkbox" value="pitta"> Humeur change lentement, stress = colère</label>
+<label><input type="checkbox" value="kapha"> Humeur stable, stress = indifférence</label>
+</div>
+
+<div class="question">
+<p>20. Sensibilité et réaction</p>
+<label><input type="checkbox" value="vata"> Sensible à ses propres sentiments, fuit le conflit</label>
+<label><input type="checkbox" value="pitta"> Moins sensible, combat le conflit</label>
+<label><input type="checkbox" value="kapha"> Sensible aux sentiments des autres, cherche la paix</label>
+</div>
+
+<div class="question">
+<p>21. Relation de couple</p>
+<label><input type="checkbox" value="vata"> Parfois dépendante</label>
+<label><input type="checkbox" value="pitta"> Parfois jalouse</label>
+<label><input type="checkbox" value="kapha"> Stable et sécurisante</label>
+</div>
+
+<div class="question">
+<p>22. Expression affective</p>
+<label><input type="checkbox" value="vata"> Par les mots</label>
+<label><input type="checkbox" value="pitta"> Par les cadeaux</label>
+<label><input type="checkbox" value="kapha"> Par le toucher</label>
+</div>
+
+<div class="question">
+<p>23. Réaction blessure/trauma</p>
+<label><input type="checkbox" value="vata"> Pleure ou anxiété</label>
+<label><input type="checkbox" value="pitta"> Argumente ou dénie</label>
+<label><input type="checkbox" value="kapha"> Se retire ou devient lunatique</label>
+</div>
+
+<div class="question">
+<p>24. Confiance en soi</p>
+<label><input type="checkbox" value="vata"> Timide</label>
+<label><input type="checkbox" value="pitta"> Extérieurement confiant</label>
+<label><input type="checkbox" value="kapha"> Confiance intérieure</label>
+</div>
+
+<!-- ===== PROFIL PHYSIQUE ===== -->
+<div class="question">
+<p>25. Cheveux et peau</p>
+<label><input type="checkbox" value="vata"> Cheveux fins/blonds, peau sèche</label>
+<label><input type="checkbox" value="pitta"> Cheveux fins/roux, peau normale ou grasse</label>
+<label><input type="checkbox" value="kapha"> Cheveux épais/noirs, peau grasse</label>
+</div>
+
+<div class="question">
+<p>26. Température et teint</p>
+<label><input type="checkbox" value="vata"> Mains/pieds froids, teint pâle</label>
+<label><input type="checkbox" value="pitta"> Corps chaud, teint rosé/rouge</label>
+<label><input type="checkbox" value="kapha"> Corps frais, teint foncé</label>
+</div>
+
+<div class="question">
+<p>27. Yeux et dents</p>
+<label><input type="checkbox" value="vata"> Yeux petits, dents très grandes ou très petites</label>
+<label><input type="checkbox" value="pitta"> Yeux moyens, dents moyennes</label>
+<label><input type="checkbox" value="kapha"> Yeux grands, dents moyennes à grandes</label>
+</div>
+
+<div class="question">
+<p>28. Morphologie et digestion</p>
+<label><input type="checkbox" value="vata"> Mince, prend difficilement du poids, constipation possible</label>
+<label><input type="checkbox" value="pitta"> Poids moyen, digestion rapide</label>
+<label><input type="checkbox" value="kapha"> Poids lourd, prend facilement du poids, digestion lente</label>
+</div>
+
+<!-- ===== PROFIL FITNESS ===== -->
+<div class="question">
+<p>29. Tolérance à l’effort et endurance</p>
+<label><input type="checkbox" value="vata"> Faible tolérance, endurance moyenne</label>
+<label><input type="checkbox" value="pitta"> Tolérance moyenne, bonne endurance</label>
+<label><input type="checkbox" value="kapha"> Excellente tolérance et endurance</label>
+</div>
+
+<div class="question">
+<p>30. Force et vitesse</p>
+<label><input type="checkbox" value="vata"> Force moyenne, course rapide mais fatigue rapide</label>
+<label><input type="checkbox" value="pitta"> Force au-dessus de la moyenne, vitesse moyenne</label>
+<label><input type="checkbox" value="kapha"> Force élevée, course lente mais stable</label>
+</div>
+
+<div class="question">
+<p>31. Motivation et réactions</p>
+<label><input type="checkbox" value="vata"> N’aime pas la compétition, réactions rapides</label>
+<label><input type="checkbox" value="pitta"> Motivé par la compétition, réactions moyennes</label>
+<label><input type="checkbox" value="kapha"> Supporte la compétition, réactions lentes</label>
+</div>
+
+</form>
+
+<div class="buttons">
+  <button type="button" onclick="calculateDosha()">Voir mon profil</button>
+  <button type="button" onclick="downloadPDF()">Télécharger mon résultat en PDF</button>
+</div>
+
+<div class="result" id="result"></div>
+
+<!-- Import jsPDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script>
+let resultText = "";
+
+function calculateDosha() {
+  let vata = 0, pitta = 0, kapha = 0;
+  const checkboxes = document.querySelectorAll('input[type="checkbox"]:checked');
+
+  checkboxes.forEach(cb => {
+    if(cb.value === "vata") vata++;
+    else if(cb.value === "pitta") pitta++;
+    else if(cb.value === "kapha") kapha++;
+  });
+
+  let dominant = "Équilibré";
+  if(vata > pitta && vata > kapha) dominant = "Vata dominant";
+  else if(pitta > vata && pitta > kapha) dominant = "Pitta dominant";
+  else if(kapha > vata && kapha > pitta) dominant = "Kapha dominant";
+
+  resultText = `Résultats :\nVata : ${vata} points\nPitta : ${pitta} points\nKapha : ${kapha} points\n\nProfil dominant : ${dominant}`;
+
+  document.getElementById("result").innerHTML = resultText.replace(/\n/g,"<br>");
+}
+
+function downloadPDF() {
+  if(!resultText) {
+    alert("Veuillez d'abord calculer votre profil en cliquant sur 'Voir mon profil'.");
+    return;
+  }
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF();
+
+  doc.setFont("helvetica", "bold");
+  doc.setFontSize(18);
+  doc.text("Résultat du Questionnaire Dosha", 20, 20);
+
+  doc.setFont("helvetica", "normal");
+  doc.setFontSize(14);
+  const lines = resultText.split("\n");
+  let y = 40;
+  lines.forEach(line => {
+    doc.text(line, 20, y);
+    y += 10;
+  });
+
+  doc.save("resultat_dosha.pdf");
+}
+</script>
+
+</body>
+</html>
